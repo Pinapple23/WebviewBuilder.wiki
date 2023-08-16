@@ -158,5 +158,10 @@ Suitable for complex relationships and structured data. | Supports horizontal sc
 8. Distribution and Sharing:
 * Users receive a shareable link to their customized webview.
 * The link points to the hosted webview file (on CDN, S3, or SSR).
+
+***
+# Sprint Planning
+[Sprint 1](https://sleet-foe-386.notion.site/Web-view-Builder-Plan-996d62c5e66044fca3a29263fb0e791b)
+[Next sprints](https://github.com/orgs/tactful-ai/projects/10/views/1)
 </body>
 </html>
