@@ -110,10 +110,17 @@ Suitable for complex relationships and structured data. | Supports horizontal sc
 
 ![](https://raw.githubusercontent.com/aconia-co/messenger-bot-webview-toolkit/master/img-res/builder_selectionlist_15in.png)
 </body>
+
+***
+
 # The stack used:
+
 * Frontend: React + Atomic structured 
 * Backend: Node + Express
 * Database: NoSQL MongoDB
+
+***
+# Projects Flow
 
 1. User Interaction and Customization:
 * Users access the webview builder platform.
