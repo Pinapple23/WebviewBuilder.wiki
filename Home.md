@@ -30,11 +30,31 @@ Frontend architecture refers to the way you organize your code, components, and 
 2. Component-based Architecture (React, Vue, Angular):
    Most modern frontend frameworks like React, Vue.js, and Angular inherently encourage a component-based architecture. In this approach, you break down your UI into reusable components, each responsible for a specific part of the user interface. This improves modularity, reusability, and maintainability.
 Drawbacks:
-Breaking of component 
-Limited Customization Options
-High Maintenance 
-Degrade Readability
+* Breaking of component 
+* Limited Customization Options
+* High Maintenance 
+* Degrade Readability
 
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-d0508925-7fff-f704-4d00-e87927bedd98"><ol style="margin-top:0;margin-bottom:0;padding-inline-start:48px;"><li dir="ltr" style="list-style-type:decimal;font-size:12pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;margin-left: -36pt;" aria-level="1"><h1 dir="ltr" style="line-height:1.38;margin-top:20pt;margin-bottom:6pt;" role="presentation"><span style="font-size:12pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">UI Library&nbsp;</span></h1></li></ol><br /><div dir="ltr" style="margin-left:0pt;" align="left">
+
+<html>
+<body>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-25a4a518-7fff-f8cc-f287-60ece9296cb1">
+
+Library / Framework | Key Features | Potential Issues
+-- | -- | --
+Ant Design (antd) | - Rich set of components | - May have a steep learning curve
+- Follows a consistent design system | - Limited customization options
+- Great for enterprise applications |  
+- Strong documentation and community support |  
+Material-UI (MUI) | - Based on Google's Material Design principles | - Can result in larger bundle size
+- Wide variety of customizable components | - Over-customization can be complex
+- Good theming and styling options |  
+- Extensive documentation and active community |  
+
+</b><!--EndFragment-->
+</body>
+</html>
 
 </body>
 </html>
