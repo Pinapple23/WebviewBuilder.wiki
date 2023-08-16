@@ -85,5 +85,21 @@ CSS architecture refers to a systematic approach to organizing and structuring y
 
 BEM (Block Element Modifier): BEM is a naming convention that encourages naming CSS classes based on their purpose and relationship within the HTML structure. It promotes modularity and reduces the chances of style conflicts.
 ![](https://en.bem.info/kFetIbKxQdABHhUecbic45Il0Bg.png)
+
+<html>
+<body>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-1d723bf6-7fff-05fd-58aa-31443b8d5ea8"><ol style="margin-top:0;margin-bottom:0;padding-inline-start:48px;"><li dir="ltr" style="list-style-type:decimal;font-size:12pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;margin-left: -36pt;" aria-level="6"><h1 dir="ltr" style="line-height:1.38;margin-top:20pt;margin-bottom:6pt;" role="presentation"><span style="font-size:12pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Database</span></h1></li></ol><br /><div dir="ltr" style="margin-left:0pt;" align="left">
+
+SQL | NoSQL
+-- | --
+Structured Query Language for relational databases. | Non-relational databases (e.g., document, key-value, graph).
+Uses tables and predefined schema. | Schema-less, flexible, and scalable.
+Ensures data integrity with ACID transactions. | Better for handling unstructured, variable, or rapidly evolving data.
+Suitable for complex relationships and structured data. | Supports horizontal scaling and high availability.
+
+</div><br /><br /><p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:11pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">For a dynamic webview builder, </span><span style="font-size:11pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">NoSQL</span><span style="font-size:11pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;"> might be preferred due to its flexibility and scalability. As dynamic webviews can involve diverse content and interactions, a NoSQL database could handle varying data structures efficiently. However, the choice depends on factors like the specific data requirements, the scale of the project, and your team's familiarity with each technology.</span></p></b><br class="Apple-interchange-newline"><!--EndFragment-->
+</body>
+</html>
+
 </body>
 </html>
