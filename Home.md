@@ -75,8 +75,15 @@ Simple syntax with curly braces and semicolons. | Introduces variables and nesti
 Limited functions. | Offers more functions and custom functions.
 Supports @import for importing styles. | Supports @import and extends styles with @extend.
 
-</div><br /><p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:11pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">In conclusion, SCSS stands out as a robust and versatile choice for styling, particularly in extensive projects where structured organization and adaptability are crucial. On the other hand, CSS remains the fundamental building block of web design and is well-suited for smaller endeavors or scenarios that don't demand advanced functionalities.</span></p></b><br class="Apple-interchange-newline"><!--EndFragment-->
+</div><br /><p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:11pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">In conclusion, SCSS stands out as a robust and versatile choice for styling, particularly in extensive projects where structured organization and adaptability are crucial. On the other hand, CSS remains the fundamental building block of web design and is well-suited for smaller endeavors or scenarios that don't demand advanced functionalities like our project</span></p></b><br class="Apple-interchange-newline"><!--EndFragment-->
 </body>
 </html>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-794b0934-7fff-d80c-7c57-fe1acc1c64cb"><ol style="margin-top:0;margin-bottom:0;padding-inline-start:48px;"><li dir="ltr" style="list-style-type:decimal;font-size:12pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;margin-left: -36pt;" aria-level="5"><h1 dir="ltr" style="line-height:1.38;margin-top:20pt;margin-bottom:6pt;" role="presentation"><span style="font-size:12pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">CSS architecture 
+&nbsp;</span></h1></li></ol><br /><div dir="ltr" style="margin-left:0pt;" align="left">
+CSS architecture refers to a systematic approach to organizing and structuring your CSS code for better maintainability, scalability, and collaboration among developers.
+[CSS modules](https://github.com/css-modules/css-modules) will be used along with 
+
+BEM (Block Element Modifier): BEM is a naming convention that encourages naming CSS classes based on their purpose and relationship within the HTML structure. It promotes modularity and reduces the chances of style conflicts.
+![](https://en.bem.info/kFetIbKxQdABHhUecbic45Il0Bg.png)
 </body>
 </html>
