@@ -22,6 +22,7 @@ Frontend architecture refers to the way you organize your code, components, and 
    - Organisms: Assemblies of molecules (e.g., header, card).
    - Templates: Layout structures for placing organisms.
    - Pages: Actual instances of templates with real content.
+![](https://miro.medium.com/v2/resize:fit:2000/1*V5oi-JrH4RlEQuYdVrQXig.png)
 
    This methodology encourages reusability, consistency, and a systematic approach to building UI components.
 
