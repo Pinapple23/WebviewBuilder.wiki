@@ -2,6 +2,11 @@ Welcome to the WebviewBuilder wiki!
 # Week 1 Discoveries
 <html>
 <body>
+Each team member done a research on the available technologies and their best practice:
+[Omar's Research](https://docs.google.com/document/d/1CQCnHHS-Cp3m0M8y1Bd5ORS07yeRLiQHDm6vklPaRX0/edit?usp=sharing)
+[Veronika's Research](https://docs.google.com/document/d/1hHFt-azrgHFuhpfDlNs2Y4N9YtSDK_Gy_C3k-mifvsc/edit?usp=sharing)
+Then we discussed what should we use to build the platform.
+### Here is a summary of our discoveries 
 <!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-d0508925-7fff-f704-4d00-e87927bedd98"><ol style="margin-top:0;margin-bottom:0;padding-inline-start:48px;"><li dir="ltr" style="list-style-type:decimal;font-size:12pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;margin-left: -36pt;" aria-level="1"><h1 dir="ltr" style="line-height:1.38;margin-top:20pt;margin-bottom:6pt;" role="presentation"><span style="font-size:12pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Frontend Framework&nbsp;</span></h1></li></ol><br /><div dir="ltr" style="margin-left:0pt;" align="left">
 
 React.js | Vue.js | Angular
@@ -105,5 +110,52 @@ Suitable for complex relationships and structured data. | Supports horizontal sc
 
 ![](https://raw.githubusercontent.com/aconia-co/messenger-bot-webview-toolkit/master/img-res/builder_selectionlist_15in.png)
 </body>
+# The stack used:
+* Frontend: React + Atomic structured 
+* Backend: Node + Express
+* Database: NoSQL MongoDB
+
+1.User Interaction and Customization:
+
+> Users access the webview builder platform.
+> They interact with a user-friendly interface to customize their webviews.
+> Customization options may include colors, fonts, layout, content, etc.
+2.Data Collection and JSON Object:
+
+User's customization choices are collected through the UI.
+The collected data is structured into a JSON object.
+JSON object contains parameters describing user preferences and customization details.
+Template Selection:
+
+The platform offers a set of pre-existing templates for webviews.
+Users select a template that suits their needs.
+JSON Data and Template Integration:
+
+The JSON data is sent to the backend server.
+Server fetches the selected template and integrates the JSON data into it.
+Customization details from JSON are applied to the template's structure and styling.
+Template Rendering and Generation:
+
+The server generates a complete HTML/CSS/JS page based on the selected template and integrated data.
+The rendered page reflects the user's customization preferences.
+File Generation and Hosting:
+
+The generated webview page can be saved as an HTML file.
+Backend offers options to upload the file to a CDN (Content Delivery Network) or an S3 bucket (Amazon Simple Storage Service).
+Alternatively, the file can be served using Server-Side Rendering (SSR).
+CDN/S3 Hosting or SSR:
+
+If CDN is chosen, the file is uploaded to a CDN service for optimized content delivery.
+If S3 bucket is chosen, the file is stored in the bucket, making it accessible through a URL.
+If SSR is chosen, the server renders the webview page on-demand and serves it directly.
+Distribution and Sharing:
+
+Users receive a shareable link to their customized webview.
+The link points to the hosted webview file (on CDN, S3, or SSR).
+Dynamic Updates (Optional):
+
+If users want to modify their webview, they revisit the builder platform.
+The platform can retrieve the saved customization JSON and template from the backend.
+Users can make adjustments, and the process repeats from step 4 onward. 
 </body>
 </html>
