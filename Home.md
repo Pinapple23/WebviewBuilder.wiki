@@ -115,47 +115,41 @@ Suitable for complex relationships and structured data. | Supports horizontal sc
 * Backend: Node + Express
 * Database: NoSQL MongoDB
 
-1.User Interaction and Customization:
+1. User Interaction and Customization:
+* Users access the webview builder platform.
+* They interact with a user-friendly interface to customize their webviews.
+* Customization options may include colors, fonts, layout, content, etc.
 
-> Users access the webview builder platform.
-> They interact with a user-friendly interface to customize their webviews.
-> Customization options may include colors, fonts, layout, content, etc.
-2.Data Collection and JSON Object:
+2. Data Collection and JSON Object:
+* User's customization choices are collected through the UI.
+* The collected data is structured into a JSON object.
+* JSON object contains parameters describing user preferences and customization details.
 
-User's customization choices are collected through the UI.
-The collected data is structured into a JSON object.
-JSON object contains parameters describing user preferences and customization details.
-Template Selection:
+3. Template Selection:
+* The platform offers a set of pre-existing templates for webviews.
+* Users select a template that suits their needs.
 
-The platform offers a set of pre-existing templates for webviews.
-Users select a template that suits their needs.
-JSON Data and Template Integration:
+4. JSON Data and Template Integration:
+* The JSON data is sent to the backend server.
+* Server fetches the selected template and integrates the JSON data into it.
+* Customization details from JSON are applied to the template's structure and styling.
 
-The JSON data is sent to the backend server.
-Server fetches the selected template and integrates the JSON data into it.
-Customization details from JSON are applied to the template's structure and styling.
-Template Rendering and Generation:
+5. Template Rendering and Generation:
+* The server generates a complete HTML/CSS/JS page based on the selected template and integrated data.
+* The rendered page reflects the user's customization preferences.
 
-The server generates a complete HTML/CSS/JS page based on the selected template and integrated data.
-The rendered page reflects the user's customization preferences.
-File Generation and Hosting:
+6. File Generation and Hosting:
+* The generated webview page can be saved as an HTML file.
+* Backend offers options to upload the file to a CDN (Content Delivery Network) or an S3 bucket (Amazon Simple Storage Service).
+* Alternatively, the file can be served using Server-Side Rendering (SSR).
 
-The generated webview page can be saved as an HTML file.
-Backend offers options to upload the file to a CDN (Content Delivery Network) or an S3 bucket (Amazon Simple Storage Service).
-Alternatively, the file can be served using Server-Side Rendering (SSR).
-CDN/S3 Hosting or SSR:
+7. CDN/S3 Hosting or SSR:
+* If CDN is chosen, the file is uploaded to a CDN service for optimized content delivery.
+* If S3 bucket is chosen, the file is stored in the bucket, making it accessible through a URL.
+* If SSR is chosen, the server renders the webview page on-demand and serves it directly.
 
-If CDN is chosen, the file is uploaded to a CDN service for optimized content delivery.
-If S3 bucket is chosen, the file is stored in the bucket, making it accessible through a URL.
-If SSR is chosen, the server renders the webview page on-demand and serves it directly.
-Distribution and Sharing:
-
-Users receive a shareable link to their customized webview.
-The link points to the hosted webview file (on CDN, S3, or SSR).
-Dynamic Updates (Optional):
-
-If users want to modify their webview, they revisit the builder platform.
-The platform can retrieve the saved customization JSON and template from the backend.
-Users can make adjustments, and the process repeats from step 4 onward. 
+8. Distribution and Sharing:
+* Users receive a shareable link to their customized webview.
+* The link points to the hosted webview file (on CDN, S3, or SSR).
 </body>
 </html>
