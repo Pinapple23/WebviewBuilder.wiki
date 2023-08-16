@@ -41,13 +41,25 @@ Drawbacks:
 <body>
 <!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-25a4a518-7fff-f8cc-f287-60ece9296cb1">
 
+<html>
+<body>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-2c35c5ed-7fff-4901-9b5f-d07a2b8243e4"><div dir="ltr" style="margin-left:-8.25pt;" align="left">
+
 Library / Framework | Key Features | Potential Issues
 -- | -- | --
-Ant Design (antd) | Rich set of components | May have a steep learning curve | Follows a consistent design system | Limited customization options | Great for enterprise applications | Strong documentation and community support |  
-Material-UI (MUI) | Based on Google's Material Design principles | Can result in larger bundle size
-Wide variety of customizable components | Over-customization can be complex
-Good theming and styling options |  
-Extensive documentation and active community |  
+Ant Design (antd) | - Rich set of components | - May have a steep learning curve
+- Follows a consistent design system | - Limited customization options
+- Supports internationalization (i18n) |  
+- Great for enterprise applications |  
+- Strong documentation and community support |  
+Material-UI (MUI) | - Based on Google's Material Design principles | - Can result in larger bundle size
+- Wide variety of customizable components | - Over-customization can be complex
+- Good theming and styling options |  
+- Extensive documentation and active community |  
+
+</div></b><!--EndFragment-->
+</body>
+</html>
 
 </b><!--EndFragment-->
 </body>
