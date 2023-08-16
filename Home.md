@@ -1,4 +1,4 @@
-![](https://miro.medium.com/v2/resize:fit:1400/1*U-jFHRJxePDHHBWtd19M8g.png)Welcome to the WebviewBuilder wiki!
+Welcome to the WebviewBuilder wiki!
 # Week 1 Discoveries
 <html>
 <body>
